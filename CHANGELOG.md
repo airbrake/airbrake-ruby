@@ -1,6 +1,6 @@
 # Airbrake Ruby Changelog
 
-### master
+### [v6.3.0][v6.3.0] (December 1, 2026)
 
 - Fix undefined method when calling '.close' on SyncSender when config.backlog is set to false.
 - Added Ruby 4.x compatibility:
@@ -1159,3 +1159,4 @@ do ... end`) and the `Airbrake.add_filter` filters. Now the former is being
 [v6.2.0]: https://github.com/airbrake/airbrake-ruby/releases/tag/v6.2.0
 [v6.2.1]: https://github.com/airbrake/airbrake-ruby/releases/tag/v6.2.1
 [v6.2.2]: https://github.com/airbrake/airbrake-ruby/releases/tag/v6.2.2
+[v6.3.0]: https://github.com/airbrake/airbrake-ruby/releases/tag/v6.3.0
